@@ -11,7 +11,7 @@ Dispatch an event once. Every installed driver turns it into its own service's e
 
 ```ts
 tracker.dispatch('checkout.purchase', { value: 42, transactionId: 'order-1' });
-// Google Analytics: purchase · Meta Pixel: Purchase · Umami: checkout.purchase
+// Google Analytics: purchase · Meta Pixel: Purchase · TikTok Pixel: Purchase · Umami: checkout.purchase
 ```
 
 ### Packages
@@ -22,6 +22,7 @@ tracker.dispatch('checkout.purchase', { value: 42, transactionId: 'order-1' });
 | [`@trackwire/nuxt`](https://github.com/trackwire/nuxt) | Nuxt module | [![npm](https://img.shields.io/npm/v/@trackwire/nuxt?label=&color=0d9488)](https://www.npmjs.com/package/@trackwire/nuxt) |
 | [`@trackwire/google-analytics`](https://github.com/trackwire/google-analytics) | Google Analytics and Google Tag Manager driver | [![npm](https://img.shields.io/npm/v/@trackwire/google-analytics?label=&color=0d9488)](https://www.npmjs.com/package/@trackwire/google-analytics) |
 | [`@trackwire/meta-pixel`](https://github.com/trackwire/meta-pixel) | Meta Pixel driver | [![npm](https://img.shields.io/npm/v/@trackwire/meta-pixel?label=&color=0d9488)](https://www.npmjs.com/package/@trackwire/meta-pixel) |
+| [`@trackwire/tiktok-pixel`](https://github.com/trackwire/tiktok-pixel) | TikTok Pixel driver | [![npm](https://img.shields.io/npm/v/@trackwire/tiktok-pixel?label=&color=0d9488)](https://www.npmjs.com/package/@trackwire/tiktok-pixel) |
 | [`@trackwire/umami`](https://github.com/trackwire/umami) | Umami driver | [![npm](https://img.shields.io/npm/v/@trackwire/umami?label=&color=0d9488)](https://www.npmjs.com/package/@trackwire/umami) |
 | [`@trackwire/consentos`](https://github.com/trackwire/consentos) | ConsentOS consent driver | [![npm](https://img.shields.io/npm/v/@trackwire/consentos?label=&color=0d9488)](https://www.npmjs.com/package/@trackwire/consentos) |
 
