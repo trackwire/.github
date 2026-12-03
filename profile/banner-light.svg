@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Trackwire</title>
+  <desc id="desc">One event is dispatched once, passes the consent gate and reaches Google Analytics, Meta Pixel, TikTok Pixel and Umami, each under its own event name.</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { .pulse { display: none; } }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+
+  <text x="64" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.5" fill="#0d9488">OPEN SOURCE · MIT</text>
+  <text x="62" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#1f2328">Trackwire</text>
+  <text x="64" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="23" fill="#59636e">One event. Every analytics service.</text>
+  <text x="64" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="23" font-weight="600" fill="#0d9488">Consent first.</text>
+
+    <path id="wire-0" d="M 752 150 C 864 150, 864 60, 960 60" fill="none" stroke="#afb8c1" stroke-width="2"/>
+    <path id="wire-1" d="M 752 150 C 864 150, 864 120, 960 120" fill="none" stroke="#afb8c1" stroke-width="2"/>
+    <path id="wire-2" d="M 752 150 C 864 150, 864 180, 960 180" fill="none" stroke="#afb8c1" stroke-width="2"/>
+    <path id="wire-3" d="M 752 150 C 864 150, 864 240, 960 240" fill="none" stroke="#afb8c1" stroke-width="2"/>
+  <line x1="864" y1="44" x2="864" y2="256" stroke="#0d9488" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 6" opacity="0.6"/>
+  <text x="864" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" text-anchor="middle" fill="#0d9488">CONSENT</text>
+
+    <circle cx="864" cy="105" r="4.5" fill="#f6f8fa" stroke="#0d9488" stroke-width="2"/>
+    <circle cx="864" cy="135" r="4.5" fill="#f6f8fa" stroke="#0d9488" stroke-width="2"/>
+    <circle cx="864" cy="165" r="4.5" fill="#f6f8fa" stroke="#0d9488" stroke-width="2"/>
+    <circle cx="864" cy="195" r="4.5" fill="#f6f8fa" stroke="#0d9488" stroke-width="2"/>
+
+    <circle class="pulse" r="4" fill="#0d9488">
+      <animateMotion dur="2.8s" begin="0.00s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#wire-0" xlink:href="#wire-0"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.8s" begin="0.00s" repeatCount="indefinite"/>
+    </circle>
+    <circle class="pulse" r="4" fill="#0d9488">
+      <animateMotion dur="2.8s" begin="0.35s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#wire-1" xlink:href="#wire-1"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.8s" begin="0.35s" repeatCount="indefinite"/>
+    </circle>
+    <circle class="pulse" r="4" fill="#0d9488">
+      <animateMotion dur="2.8s" begin="0.70s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#wire-2" xlink:href="#wire-2"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.8s" begin="0.70s" repeatCount="indefinite"/>
+    </circle>
+    <circle class="pulse" r="4" fill="#0d9488">
+      <animateMotion dur="2.8s" begin="1.05s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#wire-3" xlink:href="#wire-3"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.8s" begin="1.05s" repeatCount="indefinite"/>
+    </circle>
+
+  <g>
+    <rect x="556" y="122" width="196" height="56" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+    <text x="574" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1" fill="#59636e">DISPATCH</text>
+    <text x="574" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#1f2328">checkout.purchase</text>
+  </g>
+
+    <g>
+      <rect x="960" y="36" width="204" height="48" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+      <text x="976" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f2328">Google Analytics</text>
+      <text x="976" y="75" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#59636e">purchase</text>
+    </g>
+    <g>
+      <rect x="960" y="96" width="204" height="48" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+      <text x="976" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f2328">Meta Pixel</text>
+      <text x="976" y="135" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#59636e">Purchase</text>
+    </g>
+    <g>
+      <rect x="960" y="156" width="204" height="48" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+      <text x="976" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f2328">TikTok Pixel</text>
+      <text x="976" y="195" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#59636e">Purchase</text>
+    </g>
+    <g>
+      <rect x="960" y="216" width="204" height="48" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+      <text x="976" y="237" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f2328">Umami</text>
+      <text x="976" y="255" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#59636e">checkout.purchase</text>
+    </g>
+</svg>
