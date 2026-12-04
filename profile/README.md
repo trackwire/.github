@@ -25,6 +25,7 @@ tracker.dispatch('checkout.purchase', { value: 42, transactionId: 'order-1' });
 | [`@trackwire/tiktok-pixel`](https://github.com/trackwire/tiktok-pixel) | TikTok Pixel driver | [![npm](https://img.shields.io/npm/v/@trackwire/tiktok-pixel?label=&color=0d9488)](https://www.npmjs.com/package/@trackwire/tiktok-pixel) |
 | [`@trackwire/umami`](https://github.com/trackwire/umami) | Umami driver | [![npm](https://img.shields.io/npm/v/@trackwire/umami?label=&color=0d9488)](https://www.npmjs.com/package/@trackwire/umami) |
 | [`@trackwire/consentos`](https://github.com/trackwire/consentos) | ConsentOS consent driver | [![npm](https://img.shields.io/npm/v/@trackwire/consentos?label=&color=0d9488)](https://www.npmjs.com/package/@trackwire/consentos) |
+| [`@trackwire/capacitor`](https://github.com/trackwire/capacitor) | Capacitor integration: App Tracking Transparency and platform parameter | [![npm](https://img.shields.io/npm/v/@trackwire/capacitor?label=&color=0d9488)](https://www.npmjs.com/package/@trackwire/capacitor) |
 
 ### Get started
 
