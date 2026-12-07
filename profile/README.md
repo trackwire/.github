@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
-    <img alt="Trackwire: one event, every analytics service, consent first" src="./banner-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/images/banner/dark.svg">
+    <img alt="Trackwire: one event, every analytics service, consent first" src="./assets/images/banner/light.svg">
   </picture>
 </p>
 
